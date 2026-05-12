@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | RDM Restoration</title>
+  <meta name="description" content="Contact RDM Restoration for a consultation or questions about your restoration project.">
+  <link rel="stylesheet" href="css/main.css">
+  <meta property="og:title" content="Contact RDM Restoration">
+  <meta property="og:description" content="Request a consultation or ask a question.">
+  <meta property="og:type" content="website">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="index.html"><img src="images/logo/logo.jpg" alt="RDM Restoration"></a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html" class="btn-nav" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-header">
+      <div class="container">
+        <h1>Contact us</h1>
+        <p>We will get back to you as soon as we can.</p>
+      </div>
+    </header>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="grid-3" style="grid-template-columns: 1fr; max-width: 560px;">
+          <div class="card">
+            <h2 class="section__title" style="margin-bottom: 1rem;">Send a message</h2>
+            <p class="section__lead" style="margin-bottom: 1rem;">For GitHub Pages (static hosting), wire this form to a service such as <a href="https://formspree.io" rel="noopener noreferrer">Formspree</a> or <a href="https://www.netlify.com/products/forms/" rel="noopener noreferrer">Netlify Forms</a> by setting the form <code>action</code> URL.</p>
+            <form class="form" action="#" method="post">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic">
+                <option value="consultation">Consultation request</option>
+                <option value="estimate">Estimate</option>
+                <option value="other">Other</option>
+              </select>
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Tell us about your project…"></textarea>
+
+              <button type="submit" class="btn btn--primary">Submit</button>
+            </form>
+          </div>
+        </div>
+        <div class="prose" style="margin-top: 2rem;">
+          <h2>Other ways to reach us</h2>
+          <p>Add business phone, mailing address, and professional email (e.g. <strong>info@rdmrestoration.com</strong>) once domain email is set up.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <h3>RDM Restoration</h3>
+        <p>Restoration and repair services for residential and commercial clients.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>Add phone when available</li>
+          <li>Add email (e.g. info@yourdomain.com)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>&copy; <span id="year"></span> RDM Restoration. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
